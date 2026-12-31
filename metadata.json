@@ -1,0 +1,6 @@
+{
+  "name": "Calm Dash",
+  "description": "A serene pastel minimalist endless runner game with double-jump, fast-fall, parallax hills, and procedural Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
